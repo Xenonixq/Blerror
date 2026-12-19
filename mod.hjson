@@ -1,0 +1,13 @@
+name: blerror
+displayName: "Blerror"
+subtitle: "\u26A0бля"
+author: "[[]#ace3f3]Xenonix"
+description:
+'''
+[[]#ace3f3]Изменяет ohno на "бля".
+'''
+version: "1.0"
+minGameVersion: "146"
+java: false
+hidden: true
+repo: Xenonixq/Blerror
